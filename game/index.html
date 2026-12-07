@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soccer Showdown — Ember Foxes vs Cobalt Wolves</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #07180d;
+    min-height: 100%;
+    font-family: sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: min(960px, 96vw);
+    height: auto;
+    border: 3px solid #1d5a2c;
+    border-radius: 10px;
+    background: #0b2412;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+  }
+  .hint {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px;
+    margin-top: 12px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="680"></canvas>
+<p class="hint">WASD / Arrows move &middot; Shift sprint &middot; Space shoot &middot; X pass &middot; Q switch player &middot; P pause &middot; M mute</p>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/ball.js"></script>
+<script src="src/players.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/match.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
